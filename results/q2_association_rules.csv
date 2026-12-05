@@ -1,0 +1,7 @@
+rule,antecedent,consequent,support,confidence,lift
+Depth=deep (>300 km) -><br>Area=Fiji,Depth=deep (>300 km),Area=Fiji,0.013,0.325,17.947
+Area=Fiji -><br>Depth=deep (>300 km),Area=Fiji,Depth=deep (>300 km),0.013,0.691,17.947
+Area=Peru -><br>Depth=intermediate (70-300 km),Area=Peru,Depth=intermediate (70-300 km),0.005,0.361,2.72
+Area=Vanuatu -><br>Depth=intermediate (70-300 km),Area=Vanuatu,Depth=intermediate (70-300 km),0.012,0.349,2.626
+Area=Mid-Atlantic Ridge -><br>Depth=shallow (<70 km),Area=Mid-Atlantic Ridge,Depth=shallow (<70 km),0.026,1.0,1.207
+Area=New Caledonia -><br>Depth=shallow (<70 km),Area=New Caledonia,Depth=shallow (<70 km),0.014,0.996,1.202
